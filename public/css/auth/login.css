@@ -1,0 +1,17 @@
+    .fa-eye, .fa-eye-slash {
+        cursor: pointer;
+        color: #6c757d;
+        vertical-align: middle;
+    }
+    .input-group-append {
+        position: absolute;
+        top: 38px;
+        right: 6px;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+    }
+    #togglePassword {
+        cursor: pointer;
+        user-select: none; /* 텍스트 선택 방지 */
+    }

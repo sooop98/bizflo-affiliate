@@ -1,0 +1,664 @@
+.loading {
+  display: none;
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  z-index: 9999;
+}
+
+.br-menu-sub2 {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 27px;
+  background-color: #1a2432;
+  /* display: none; */
+  border-bottom-right-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+
+td {
+  vertical-align: middle !important;
+  /* 텍스트 수직 가운데 정렬 */
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.searchbtn {
+  float: right;
+}
+
+.searchtype {
+  max-width: 24%;
+}
+
+.searchstatus {
+  max-width: 23.6%;
+}
+
+.searchwave {
+  max-width: 2.333333%;
+}
+
+.searchtop {
+  border-radius: 10px;
+}
+
+.input_company {
+  margin-bottom: 20px;
+}
+
+.modalline {
+  border-top: 1px solid #b9b9b9;
+}
+
+.section-content {
+  transition: max-height 0.3s ease;
+  overflow: hidden;
+  max-height: 1000px;
+}
+
+.section-content.collapsed {
+  max-height: 0;
+}
+
+.collapsed {
+  max-height: 0;
+}
+
+.ckbox span {
+  margin-left: 15px;
+}
+
+.columndiv {
+  padding-left: 0;
+  width: 100%;
+}
+
+.companytop {
+  display: flex;
+}
+
+.statuslabel {
+  padding: 0;
+  line-height: 1.55;
+  width: 25%;
+}
+
+.vir_keyword {
+  width: 15%;
+  display: block;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25;
+  color: #495057;
+  background-color: #fff;
+  background-image: none;
+  background-clip: padding-box;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+  transition: border-color ease-in-out 0.15s, box-shadow ease-in-out 0.15;
+  margin-left: 10px;
+}
+
+.vir_search {
+  margin-right: 5px;
+}
+
+.vir_excel {
+  margin-right: 10px;
+}
+
+.vir-table th {
+  text-align: center;
+  border: none;
+  font-size: 14px !important;
+}
+
+.vir-table td {
+  border: none;
+  text-align: center;
+}
+
+th.sortable a {
+  color: inherit;
+  text-decoration: none;
+}
+
+th.sorted-asc::after {
+  content: " ▲";
+  font-size: 12px;
+}
+
+th.sorted-desc::after {
+  content: " ▼";
+  font-size: 12px;
+}
+
+.active .page-link {
+  background-color: #0866c6 !important;
+}
+
+.verstatus {
+  margin-left: 10px;
+  line-height: 0;
+  width: 20%;
+}
+
+.contable th {
+  color: #000 !important;
+  text-align: center;
+  padding: 0.6rem !important;
+}
+
+.contable td {
+  border: none;
+  text-align: center;
+}
+
+.contract-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.contract-new {
+  color: #005eff;
+  border: 1px solid #005eff;
+  background-color: #eef4ff;
+}
+
+.contract-extend {
+  color: #ff6c18;
+  border: 1px solid #ffcc91;
+  background-color: #fff3c2;
+}
+
+.contract-prev {
+  color: #0d9120;
+  border: 1px solid #a4e8a9;
+  background-color: #c9f3c4;
+}
+
+.contract-renew {
+  color: #800080;
+  border: 1px solid #bc89cf;
+  background-color: #e0dbff;
+}
+
+.contract-end {
+  color: #ff0000;
+  border: 1px solid #fa7a7a;
+  background-color: #ffdbdb;
+}
+
+.contract-nome {
+  color: #000000;
+  border: 1px solid #5b5b5b;
+  background-color: #d0d0d0;
+}
+
+.contract-newtop {
+  color: #005eff;
+  border: 1px solid #005eff;
+  background-color: #eef4ff;
+}
+
+.contract-extendtop {
+  color: #ff6c18;
+  border: 1px solid #ffcc91;
+  background-color: #fff3c2;
+}
+
+.contract-prevtop {
+  color: #0d9120;
+  border: 1px solid #a4e8a9;
+  background-color: #c9f3c4;
+}
+
+.contract-renewtop {
+  color: #800080;
+  border: 1px solid #bc89cf;
+  background-color: #e0dbff;
+}
+
+.contract-endtop {
+  color: #ff0000;
+  border: 1px solid #fa7a7a;
+  background-color: #ffdbdb;
+}
+
+.contract-nometop {
+  color: #000000;
+  border: 1px solid #5b5b5b;
+  background-color: #d0d0d0;
+}
+
+.constatus {
+  width: 10%;
+}
+
+.br-section-wrapper {
+  padding: 30px 20px;
+  border-radius: 10px;
+}
+
+.columnth {
+  width: 4%;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-left: 10px;
+  height: 100%;
+}
+
+/* 모달 배경 */
+.custom-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: none;
+  /* 숨김 상태 */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* 모달 보이기 */
+.custom-modal.show {
+  display: flex;
+}
+
+/* 모달 박스 */
+.custom-modal-dialog {
+  background: white;
+  border-radius: 6px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 모달 헤더 */
+.custom-modal-header {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 닫기 버튼 */
+.custom-close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* 모달 바디 */
+.custom-modal-body {
+  padding: 1rem;
+}
+
+/* 모달 푸터 */
+.custom-modal-footer {
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+  text-align: right;
+}
+
+.custom-modal-footer button {
+  margin-left: 0.5rem;
+}
+
+.open-memo-cell {
+  color: #007bff;
+  /*text-decoration: underline;*/
+  cursor: pointer;
+}
+
+.company_name {
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.clearBtn {
+  width: 12px;
+  height: 12px;
+  position: relative;
+  right: 25px;
+  cursor: pointer;
+}
+
+td.open-memo-cell {
+  font-family: "Arial", sans-serif;
+  font-weight: normal;
+  letter-spacing: 0;
+}
+
+.roomset {
+  background-color: #999999;
+  border-color: #999999;
+}
+
+.roombadge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.inroom {
+  color: #0f30df;
+  border: 1px solid #d4daf9;
+  background-color: #ebeeff;
+}
+
+.emptyroom {
+  color: #000000;
+  border: 1px solid #5b5b5b;
+  background-color: #d0d0d0;
+}
+
+.statusbadge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.inr {
+  color: #0f30df;
+  border: 1px solid #d4daf9;
+  background-color: #ebeeff;
+}
+
+.outr {
+  color: #0d9120;
+  border: 1px solid #a4e8a9;
+  background-color: #c9f3c4;
+}
+
+.nav-link {
+  color: #607d8b;
+}
+
+.nav-link.active {
+  font-weight: bold;
+}
+
+.custom-nav-link {
+  border: 1px solid #f5f3f3;
+  background-color: #ffffff;
+}
+
+.custom-nav-link.active {
+  color: #226bef;
+  border-bottom: 2px solid #007bff;
+  font-weight: bold;
+}
+
+.currentTime {
+  font-size: 15px;
+  margin-right: 100px;
+  margin-top: 9px;
+}
+
+.clickable {
+  max-width: 150px;
+  cursor: pointer;
+}
+
+.columnicon {
+  background-color: #e9ecef;
+  border-color: #e9ecef;
+}
+
+.search-filter-area {
+  gap: 8px;
+}
+
+.main {
+  background-color: #f5f5f5;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+  display: flex !important;
+}
+
+a.btn-light {
+  background-color: lightgray;
+}
+
+a.tx-black {
+  font-weight: 500 !important;
+}
+
+.shadow-bottom {
+  box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.8) !important;
+}
+
+h3.tx-bold {
+  color: #000;
+  font-weight: bold;
+}
+
+.custom-padding {
+  padding: 30px 30px;
+}
+
+.weekfilter {
+  width: fit-content;
+  /* 내용에 맞게 너비 자동 조절 */
+  margin-left: 0;
+  /* 좌측 정렬 */
+  padding-left: 0;
+  /* 필요 시 패딩 제거 */
+}
+
+.h-74 {
+  height: 74%;
+}
+
+.custom-bg-gray {
+  background-color: #d9d9d9;
+}
+
+.rounded {
+  border-radius: 10px !important;
+}
+
+.custom-mg-t {
+  margin-top: 19px;
+}
+
+.custom-p-3 {
+  padding: 1.25rem;
+}
+
+.bot-search {
+  gap: 10px;
+}
+
+.upload-dropzone {
+  border: 2px dashed #cbd5e0;
+  border-radius: 0.5rem;
+  padding: 2rem 1rem;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.upload-dropzone:hover {
+  border-color: #5b93ff;
+}
+
+.upload-dropzone.is-dragover {
+  border-color: #5b93ff;
+  background: #f5f8ff;
+}
+
+.upload-dropzone.has-file {
+  border-color: #28a745;
+  background: #f6fff8;
+}
+
+#modalLoading .modal-content {
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+#modalExcelSuccess .modal-content,
+#modalExcelSystemError .modal-content,
+#modalExcelDataError .modal-content {
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.loading-ring {
+  width: 72px;
+  height: 72px;
+}
+
+.loading-ring .ring-track {
+  stroke: rgba(0, 0, 0, 0.08);
+}
+
+/* 회색 트랙 */
+.loading-ring .ring-spin {
+  stroke: #3b82f6;
+  /* 파란색(원하는 색으로 변경) */
+  stroke-dasharray: 90 113;
+  /* 보이는 구간 길이 */
+  transform-origin: 50% 50%;
+  animation: loading-rotate 1s linear infinite;
+}
+
+@keyframes loading-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.edit-top {
+  gap: 10px;
+}
+
+.mancursor {
+  cursor: pointer;
+}
+
+.roommo {
+  border: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+#modalRegister,
+#modalRegisterReside {
+  .modal-header {
+    position: relative;
+    background: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #dee2e6;
+  }
+
+  .modal.show .modal-dialog {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0 !important;
+    width: 100%;
+    max-width: 800px;
+    height: 600px;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .modal-content {
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .modal-body {
+    overflow-y: auto;
+    flex: 1 1 auto;
+  }
+}
+
+.custom-card {
+  display: block;
+}
+
+.hrline {
+  border-top: 1px solid #b9b9b9;
+  margin-top: 1.5rem;
+}
+
+.card-scroll {
+  overflow-y: scroll;
+  height: 285px;
+}
+
+.roomListContainer {
+  overflow-y: scroll;
+  height: 260px;
+}
+
+.roomodal {
+  width: 27%;
+  max-width: 600px !important;
+}
+
+.virtual-column {
+  width: 400px;
+}
+
+.company_nametop {
+  display: flex;
+}
+
+.excel_error {
+  overflow-y: scroll;
+  height: 200px;
+}
+
+.ops-supply-keyword {
+  width: auto;
+  flex: 0 0 auto;
+  margin-right: 10px;
+}
+
+.select-operation {
+  width: 100% !important;  
+}
+
+.select-nav {
+  display: flex;  
+  flex-wrap: nowrap !important;
+}

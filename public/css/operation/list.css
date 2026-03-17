@@ -1,0 +1,13 @@
+.operation-search {
+    max-width: 520px;
+    gap: 10px;
+}
+
+.search-btn {
+    display: flex;
+    gap: 10px;
+}
+
+.operation-head th {
+    text-align: center;
+}
